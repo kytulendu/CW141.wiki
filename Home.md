@@ -5,6 +5,8 @@ todo
 
 todo
 
+(picture of CW 1.41)
+
 # History
 For CU-Writer version Listing go to [Here](https://github.com/kytulendu/CW141/wiki/CU-Writer-Version-Listing)
 
