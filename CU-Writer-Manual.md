@@ -1,5 +1,4 @@
 # Printable Manual
-
 List of printable manual that include with CU Writer distributions that I can find.
 
 * CU-Writer 1.2 manual
