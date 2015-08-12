@@ -1,0 +1,16 @@
+# Printable Manual
+
+List of printable manual that include with CU Writer distributions that I can find.
+
+* CU-Writer 1.2 manual
+* CU-Writer 1.2 English manual
+* CU-Writer 1.41 manual
+* CU-Writer 1.5 manual
+* CU-Writer 1.52 manual
+* CU-Writer 1.6 manual
+
+Download all manual [Here](http://goo.gl/4wNwx9).
+
+# Books
+* เดือน สินธุพันธ์ประทุม, สำนวน หิรัญวงษ์. CU Writer : ศึกษาด้วยตนเอง เวอร์ชัน 1.52 และ 1.6. พิมพ์ครั้งที่ 2. กรุงเทพฯ : โรงพิมพ์จุฬาลงกรณ์มหาวิทยาลัย, 2536.
+* ส.อ.บุญเรือน คงเขียว. คู่มือการใช้งาน CU Writer เวอร์ชั่น 1.52 และ 1.6. ซีเอ็ดยูเคชั่น, 2537. ISBN 974-510-276-8
