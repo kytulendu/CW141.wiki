@@ -55,4 +55,4 @@ For CU-Writer version Listing go to [Here](https://github.com/kytulendu/CW141/wi
 * [CU-Writer](http://www.cp.eng.chula.ac.th/~pizzanu/temp/cuwriter.pdf)
 
 ### Other
-* [เอกสาร และคู่มือที่มาพร้อมกับโปรแกรม CU-Writer](https://github.com/kytulendu/TW/wiki/CW-Printable-Manual)
+* [เอกสาร และคู่มือที่มาพร้อมกับโปรแกรม CU-Writer](https://github.com/kytulendu/CW141/wiki/CW-Manual)
