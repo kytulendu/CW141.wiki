@@ -1,4 +1,4 @@
-#Version Listing of CU Writer
+# Version Listing of CU Writer
 
 This is the version listing of CU Writer that I can find.
 
@@ -6,7 +6,7 @@ CU Release = Official released by Chulalongkorn University.
 
 Available = Available for download.
 
-##CU Writer
+## CU Writer
 | Month | Date | Year |   Time   | Version | Available | CU Release | Comment |
 |:-----:|:----:|:----:|:--------:|:------- |:---------:|:----------:|:------- |
 | Feb   |      | 1989 |          |   1.0   |    No     |     Yes    | รุ่นทดสอบ ใช้กับเครื่องคอมพิวเตอร์ IBM PC compatible ที่มีการ์ดแสดงผลแบบ Hercules |
@@ -41,7 +41,7 @@ Available = Available for download.
 | Nov   |  30  | 1993 | 19:33:57 |   1.6   |    Yes    |     Yes    | เผยแพร่ในงานคอมพิวเตอร์ไทย '93 ณ ศุนย์ประชุมแห่งชาติสิริกิติ์ แก้ใขบักในรุ่น Nov 22 เช่น การกำหนด View Mode ไม่สามารถใช้คำสั่งผ่านคีย์บอร์ด ^UV และแก้ไขฟอนต์บางส่วน |
 | Dec   |  14  | 1993 | 15:04:40 |   1.6   |    Yes    |     Yes    | แก้ใขบักในจุดของแป้นพิมพ์แบบปัตตโชติ และแก้ไขไดเรกทอรีที่มีปัญหาให้ดีขึ้น |
 
-##CU Print
+## CU Print
 All version support following printer, except version 1.0 Feb 12 1990, can only support HP LASER Compatible.
 * EPSON EX 800, FX 80, FX 100, FX 800, FX 850, FX 1050, LQ 500, LQ 800, LQ 1050, LQ 1500, LQ 2500, LX 80, LX 800
 * NEC P5, P7, P9 XL, P2200
@@ -61,7 +61,7 @@ All version support following printer, except version 1.0 Feb 12 1990, can only 
 | Aug   |  12  | 1992 | 09:54:54 |   1.52  |    No     |     Yes    |  |
 | Aug   |  18  | 1993 | 14:46:19 |   1.6   |    Yes    |     Yes    | CU Writer 1.6 | รองรับเครื่องพิมพ์ OLYMPIA, OKI LASER PRINTER |
 
-##Font Editer
+## Font Editer
 | Month | Date | Year |   Time   | Available | Included in |
 |:-----:|:----:|:----:|:--------:|:---------:|:-----------:|
 | Nov   |  07  | 1989 | 00:25:07 |    Yes    | CU Writer 1.41 |
@@ -69,14 +69,14 @@ All version support following printer, except version 1.0 Feb 12 1990, can only 
 | Jun   |  03  | 1991 | 19:57:31 |    Yes    | CU Writer 1.52, 1.53, 1.55 |
 | Jan   |  28  | 1993 | 17:35:59 |    Yes    | CU Writer 1.6 |
 
-##CU Writer for Windows (จุฬาจารึก)
-พัฒนามาจาก CU Writer 1.52
+## CU Writer for Windows (จุฬาจารึก)
+Windows port of CU Writer 1.52. Programmed by Pichaya Jongtrakul. Funded by Computer Center at Siam Cement.
 
-###CWW77 Beta 1
+### CWW77 Beta 1
 
-###CWW77 Beta 2
+### CWW77 Beta 2
 April 09 1995
-Available
+Available for download.
 
 |  File name   |  Version |
 |:------------:|:--------:|
@@ -91,9 +91,9 @@ Available
    the normal characters (only in CWWPRINT, character sizes are all the
    same in the CWW editor).
 
-###CWW77 Release
+### CWW77 Release
 Jun 22 1995
-Available
+Available for download.
 
 |   File name  |  Version |
 |:------------:|:--------:|
@@ -103,14 +103,15 @@ Available
 1. Recognize network printer.
 2. Print page number in Thai or Arabic
 
-###CWW78 Beta 1
+### CWW78 Beta 1
 1996?
+Can only read its own (CWW78 Beta 1) format.
 
-##CU Writer for Windows with Electronic Mail Extension
+## CU Writer for Windows with Electronic Mail Extension
 พัฒนามาจาก CU Writer for Windows (CWW77) โดย ทิฆัมพร อุ่นเธียรนันท์
 
-###CWW77 E1.1
-Available
+### CWW77 E1.1
+Available for download.
 
 |  File name   |  Version |    Date    |
 |:------------:|:--------:|:----------:|
@@ -159,12 +160,12 @@ Available
 9. เพิ่ม bcc เข้าไป  สำหรับการส่งจดหมาย ตอบจดหมาย ส่งต่อจดหมาย และส่งผ่านจดหมาย   โดยถ้ากำหนดค่าตัวเลือกให้ bcc ไปยังผู้ส่งด้วย จะนำรายชื่อของผู้ส่งมาใส่ให้โดยอัตโนมัติ  และสามารถ bcc ไปยังผู้รับอื่นได้
 10. สามารถพิมพ์จดหมายฉบับที่เปิดอ่านออกทางเครื่องพิมพ์ได้
 
-###CWW77 E1.1b
+### CWW77 E1.1b
 1. สามารถ save password ได้
 2. สามารถเลือกรูปแบบของจดหมายที่ต้องการส่งได้ ทั้งแบบที่เป็น plain text และรูปแบบของแฟ้มข้อมูลของ CWW
 
-###CWW77 E1.2
-Available
+### CWW77 E1.2
+Available for download.
 
 |  File name   |  Version |    Date    |
 |:------------:|:--------:|:----------:|
