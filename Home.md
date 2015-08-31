@@ -3,12 +3,11 @@ todo
 
 ## About CU Writer
 
+![CU-WRITER 1.41, Jun 25 1990](http://i.imgur.com/LpwIBmv.png)
+
 todo
 
-(picture of CW 1.41)
-
 ## History
-For CU-Writer version Listing go to [Here](https://github.com/kytulendu/CW141/wiki/CU-Writer-Version-Listing)
 
 ซียูไรเตอร์ พัฒนาขึ้นโดยสถาบันบริการคอมพิวเตอร์ ร่วมกับภาควิชาวิศวกรรมคอมพิวเตอร์ คณะวิศวกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย เมื่อประมาณต้นปี พ.ศ.2532 เพื่อใช้กับเครื่องคอมพิวเตอร์ส่วนบุคคล IBM PC compatible ที่มีจอภาพแบบโมโนโครม และการ์ดแสดงผลแบบ Hercules ซึ่งรุ่นแรกเป็นรุ่นทดลอง ได้ให้ผู้ที่สนใจทดลองใช้เมื่อประมาณเดือนกุมภาพันธ์ พ.ศ.2532 โครงการนี้คาดหวังว่าจะเป็นโปรแกรม
 สำหรับสร้าง และแก้ไขข้อความสำหรับโปรแกรมจัดการไปรษณีย์อิเล็คทรอนิกส์ ซึ่งได้เริ่มพัฒนาตั้งแต่ปี พ.ศ.2530 แต่เนื่องจากขณะนั้นเครื่อง IBM PC ทำงานได้ช้ากว่าคนป้อนข้อมูล จึงกระทั่งบริษัท IBM ผลิตเครื่อง IBM PC XT ที่มีความเร็วพอสำหรับการทำงานของโปรแกรม
@@ -45,9 +44,12 @@ For CU-Writer version Listing go to [Here](https://github.com/kytulendu/CW141/wi
 
 ในปี พ.ศ.2541 มีการพัฒนาเพิ่มความสามารถด้านการรับส่งไปรษณีย์อิเล็คทรอนิกส์ให้กับ "จุฬาจารึก" ทางอินเทอร์เน็ตได้
 
+## Version List
+[CU-Writer version Listing](https://github.com/kytulendu/CW141/wiki/CU-Writer-Version-Listing)
+
 ## File Format
 
-More information at [File Format](https://github.com/kytulendu/CW141/wiki/File-Format) page.
+[File Format](https://github.com/kytulendu/CW141/wiki/File-Format)
 
 ## Reference
 
