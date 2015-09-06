@@ -81,15 +81,17 @@ There also FED.EXE included in CU Writer 1.5.
 
 ## Utilities
 
-CUWINDEX.EXE
+### CUWINDEX.EXE
 โปรแกรมสร้างสร้างดรรชนี ผลงานของ นายนพดล  ตังควรรณวานิช และนาย สัมพันธ์ ระรื่นรมย์ นิสิตวิศวกรรมคอมพิวเตอร์  คณะวิศวกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย
 อาจารย์ที่ปรึกษาคือ อาจารย์ วันชัย ริ้วไพบูลย์
-ใช้กับการ์ดจอ Hercules ได้เท่านัน
+
+ใช้กับการ์ดจอ Hercules ได้เท่านั้น
+
 | Month | Date | Year | Available |
 |:-----:|:----:|:----:|:---------:|
 | Dec   |  16  | 1988 |    Yes    |
 
-CW-WS.EXE
+### CW-WS.EXE
 CU Writer <-> Word Star converter, included in CU Writer 1.41.
 
 ## CU Writer for Windows (จุฬาจารึก)
