@@ -86,6 +86,7 @@ There also FED.EXE included in CU Writer 1.5.
 อาจารย์ที่ปรึกษาคือ อาจารย์ วันชัย ริ้วไพบูลย์
 
 ใช้กับการ์ดจอ Hercules ได้เท่านั้น
+
 | Month | Date | Year | Version | Available |
 |:-----:|:----:|:----:|:------- |:---------:|
 | Dec   |  16  | 1988 |   1.0   |    Yes    |
