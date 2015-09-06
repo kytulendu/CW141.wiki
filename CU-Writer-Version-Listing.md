@@ -1,12 +1,14 @@
 # Version Listing of CU Writer
 
-This is the version listing of CU Writer that I can find.
+List of known version of CU Writer and related software.
+If any one know or have version that is in or not in the list
 
 CU Release = Official released by Chulalongkorn University.
 
 Available = Available for download.
 
 ## CU Writer
+
 | Month | Date | Year |   Time   | Version | Available | CU Release | Comment |
 |:-----:|:----:|:----:|:--------:|:------- |:---------:|:----------:|:------- |
 | Feb   |      | 1989 |          |   1.0   |    No     |     Yes    | รุ่นทดสอบ ใช้กับเครื่องคอมพิวเตอร์ IBM PC compatible ที่มีการ์ดแสดงผลแบบ Hercules |
@@ -42,6 +44,7 @@ Available = Available for download.
 | Dec   |  14  | 1993 | 15:04:40 |   1.6   |    Yes    |     Yes    | แก้ใขบักในจุดของแป้นพิมพ์แบบปัตตโชติ และแก้ไขไดเรกทอรีที่มีปัญหาให้ดีขึ้น |
 
 ## CU Print
+
 All version support following printer, except version 1.0 Feb 12 1990, can only support HP LASER Compatible.
 * EPSON EX 800, FX 80, FX 100, FX 800, FX 850, FX 1050, LQ 500, LQ 800, LQ 1050, LQ 1500, LQ 2500, LX 80, LX 800
 * NEC P5, P7, P9 XL, P2200
@@ -49,7 +52,7 @@ All version support following printer, except version 1.0 Feb 12 1990, can only 
 | Month | Date | Year |   Time   | Version | Available | CU Release | Included in | Comment |
 |:-----:|:----:|:----:|:--------:|:------- |:---------:|:----------:|:-----------:|:------- |
 | Nov   |  07  | 1989 | 01:23:58 |   1.4   |    Yes    |     No     | CU Writer 1.4 [PC-98] | รุ่นทดสอบ ดัดแปลงให้ NEC-9801 โดย วิวัฒน์ วงศ์วราวิภัทร์ |
-| Feb   |  12  | 1990 | 23:52:57 |   1.0   |    Yes    |     Yes    | ไม่ได้รวมอยู่ใน CU Writer รุ่นใดๆ | รุ่นทดสอบ พัฒนามาจาก CU PRINT 1.41 ใช้กับเครื่องพิมพ์ HP LASER Compatible |
+| Feb   |  12  | 1990 | 23:52:57 |   1.0   |    Yes    |     Yes    | ไม่ได้รวมอยู่ใน CU Writer รุ่นใดๆ | 1.0 รุ่นทดสอบ พัฒนามาจาก CU PRINT 1.41 ใช้กับเครื่องพิมพ์ HP LASER Compatible (LASERP.EXE) |
 | Jun   |  25  | 1990 | 21:39:18 |   1.41  |    Yes    |     Yes    | CU Writer 1.41 |  |
 | Dec   |  02  | 1990 | 01:42:40 |   1.5   |    Yes    |     Yes    | CU Writer 1.5 | รองรับเครื่องพิมพ์ OLYMPIA, OKI LASER PRINTER |
 | Mar   |  11  | 1991 | 11:00:12 |   1.43  |    No     |     Yes    |  | รองรับเครื่องพิมพ์ OKI LASER PRINTER |
@@ -62,12 +65,32 @@ All version support following printer, except version 1.0 Feb 12 1990, can only 
 | Aug   |  18  | 1993 | 14:46:19 |   1.6   |    Yes    |     Yes    | CU Writer 1.6 | รองรับเครื่องพิมพ์ OLYMPIA, OKI LASER PRINTER |
 
 ## Font Editer
+
 | Month | Date | Year |   Time   | Available | Included in |
 |:-----:|:----:|:----:|:--------:|:---------:|:-----------:|
 | Nov   |  07  | 1989 | 00:25:07 |    Yes    | CU Writer 1.41 |
 | Oct   |  05  | 1990 | 19:08:35 |    Yes    | CU Writer 1.5 |
 | Jun   |  03  | 1991 | 19:57:31 |    Yes    | CU Writer 1.52, 1.53, 1.55 |
 | Jan   |  28  | 1993 | 17:35:59 |    Yes    | CU Writer 1.6 |
+
+There also FED.EXE included in CU Writer 1.5.
+
+## Indexer
+
+
+
+## Utilities
+
+CUWINDEX.EXE
+โปรแกรมสร้างสร้างดรรชนี ผลงานของ นายนพดล  ตังควรรณวานิช และนาย สัมพันธ์ ระรื่นรมย์ นิสิตวิศวกรรมคอมพิวเตอร์  คณะวิศวกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย
+อาจารย์ที่ปรึกษาคือ อาจารย์ วันชัย ริ้วไพบูลย์
+ใช้กับการ์ดจอ Hercules ได้เท่านัน
+| Month | Date | Year | Available |
+|:-----:|:----:|:----:|:---------:|
+| Dec   |  16  | 1988 |    Yes    |
+
+CW-WS.EXE
+CU Writer <-> Word Star converter, included in CU Writer 1.41.
 
 ## CU Writer for Windows (จุฬาจารึก)
 Windows port of CU Writer 1.52. Programmed by Pichaya Jongtrakul. Funded by Computer Center at Siam Cement.
