@@ -1,7 +1,9 @@
 # Version Listing of CU Writer
 
 List of known version of CU Writer and related software.
-If any one know or have version that is in or not in the list
+
+If any one know or have version that is in or not in the list,
+please contact me to include it to the collection, thank you.
 
 CU Release = Official released by Chulalongkorn University.
 
@@ -29,8 +31,8 @@ Available = Available for download.
 | Jun   |  10  | 1991 | 21:23:55 |   1.52  |    Yes    |     Yes    | เผยแพร่ในงานคอมพิวเตอร์ไทย '91 ในวันที่  13 มิถุนายน พ.ศ. 2534 เป็นรุ่นปรับปรุงจากรุ่น 1.51 เพื่อให้เลือกการใช้งานช่องแฟ้มเดียว หรือหลายช่องแฟ้มได้ และเพิ่มสีให้กับโปรแกรม เรียกว่ารุ่น "JUN 10" |
 | Jun   |  26  | 1991 | 21:02:36 |   1.52  |    Yes    |     Yes    | เผยแพร่ในงานอิเล็กทรอนิกส์ไทย '91 ในวันที่ 18 กรกฏาคม พ.ศ. 2534 เป็นรุ่นที่ปรับปรุงจากรุ่น  "JUN  10" โดยปรับปรุงแก้ไขปัญหาเครื่องคอมพิวเตอร์หยุดชงัก  (hang)  เป็นบางครั้งเมื่อใช้กับจอ VGA โมโนโครม และแก้ไข CUPRINT ให้พิมพ์จดหมายเวียนได้ถูกต้อง  เรียกว่ารุ่น "JUN 26" |
 |       |      | 199? |          |   1.54  |    No     |            | พัฒนาและแผยแพร่โดยบุคคลนิรนาม |
-| Jan   |  31  | 1992 | 12:57:10 |   1.55  |    Yes    |            | เหมือนกับ CU Writer 1.53 แตกต่างกันที่วันที่และ CU Print |
-|       |      | 199? |          |   1.56  |    No     |            | พัฒนาและแผยแพร่โดยบุคคลนิรนาม |
+| Jan   |  31  | 1992 | 12:57:10 |   1.55  |    Yes    |            | เหมือนกับ CU Writer 1.53 (Jun 07 1991) แตกต่างกันที่วันที่และ CU Print, พัฒนาและแผยแพร่โดยบุคคลนิรนาม |
+| Feb   |  15  | 1992 | 12:57:10 |   1.56  |    Yes    |            | เหมือนกับ CU Writer 1.55 (Jan 31 1992) แตกต่างกันที่วันที่, พัฒนาและแผยแพร่โดยบุคคลนิรนาม |
 | Apr   |  10  | 1992 | 11:47:52 |   1.52  |    Yes    |            | CW - สุขุม, เพิ่มการทำงานสำหรับอักษรเบรลล์ (Ctrl-U) |
 | Apr   |  24  | 1992 | 08:53:18 |   1.6   |    No     |            | พัฒนาต่อจากรุ่น 1.52 เพิ่มการพิมพ์สมการคณิตศาสตร์ รุ่นทดลอง บักเยอะ ได้มีการเผยแพร่ให้กับผู้มีหน้าที่ทดสอบการทำงานของโปรแกรมเพื่อหาข้อผิดพลาด |
 | Sep   |  14  | 1992 | 01:51:54 |   1.6   |    No     |            | พัฒนาต่อจากรุ่น Apr 24 สามารถพิมพ์ตัวอักษรใหญ่ ๆ ได้ ยังอยู่ในขั้นตอนการพัฒนาอยู่ |
@@ -59,7 +61,8 @@ All version support following printer, except version 1.0 Feb 12 1990, can only 
 | Jun   |  19  | 1991 | 04:17:27 |   1.41  |    Yes    |     Yes    | CU Writer 1.6 (LASER.EXE) | รองรับเครื่องพิมพ์ HP LASER, CANON BJ-10 |
 | Jul   |      | 1991 |          |   1.41  |    No     |            |  | ใช้กับเครื่องพิมพ์ HP LASER Compatible สามารถพิมพ์ขนาด 10 และ 12 ตัวอักษรต่อนิ้วได้ |
 | Jul   |  17  | 1991 | 22:41:55 |   1.52  |    Yes    |     Yes    | CU Writer 1.52 Jun 26 1991, CU Writer 1.53 | รองรับเครื่องพิมพ์ OLYMPIA, OKI LASER PRINTER |
-| Aug   |  12  | 1992 | 09:54:54 |   1.52  |    No     |     Yes    |  |
+| Feb   |  09  | 1992 | 12:56:43 |   1.56  |    Yes    |     No     | CU Writer 1.56 |  |
+| Aug   |  12  | 1992 | 09:54:54 |   1.52  |    No     |     Yes    |  |  |
 | Aug   |  18  | 1993 | 14:46:19 |   1.6   |    Yes    |     Yes    | CU Writer 1.6 | รองรับเครื่องพิมพ์ OLYMPIA, OKI LASER PRINTER |
 
 ## Font Editer
