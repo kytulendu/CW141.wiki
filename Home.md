@@ -85,7 +85,7 @@
 [ภาพหน้าจอของ CU Writer รุ่นต่างๆ](https://github.com/kytulendu/CW141/wiki/Screenshot)
 
 ## ลิงค์ดาวน์โหลด
-ดาวน์โหลด CU Writer และรหัสต้นฉบับของ CU Writer 1.41 ได้[ที่นี่](https://goo.gl/aMYPds)
+ดาวน์โหลด CU Writer และรหัสต้นฉบับของ CU Writer 1.41 ได้[ที่นี่](http://goo.gl/b0PCyM) (ใน PC/Office/CU-Writer)
 หรือที่ ftp://ftp.cs.washington.edu/pub/thaisys/software/dos/cu-writer/
 
 ## คู่มือ
