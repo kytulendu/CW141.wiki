@@ -67,6 +67,8 @@
 * ประสาท โตปิตุมาตุคุณ
 (Prasart Topitumatukhun)
 * ลักษณ์ชัย ลือชัยชนะกุล
+* วิชัย ปฏิภาภรณ์
+(Wichai Patipaporn)
 * วิทยา วงศ์อนวัช
 (Wittaya Wonganawat)
 * สุทธิพงษ์ คนาคกร
