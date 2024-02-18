@@ -87,20 +87,21 @@
 * สุวพจน์ จันทโรจนวงศ์
 
 ## รายการรุ่น
-[รายการรุ่น](./CU-Writer-Version-Listing.md)
+[รายการรุ่น](https://github.com/kytulendu/CW141/wiki/CU-Writer-Version-Listing)
 
 ## รูปแบบไฟล์
-[รูปแบบไฟล์](./File-Format.md)
+[รูปแบบไฟล์](https://github.com/kytulendu/CW141/wiki/File-Format)
 
 ## ภาพหน้าจอ
-[ภาพหน้าจอของ CU Writer รุ่นต่างๆ](./Screenshot.md)
+[ภาพหน้าจอของ CU Writer รุ่นต่างๆ](https://github.com/kytulendu/CW141/wiki/Screenshot)
 
 ## ลิงค์ดาวน์โหลด
-ดาวน์โหลด CU Writer และรหัสต้นฉบับของ CU Writer 1.41 ได้[ที่นี่](https://mega.nz/folder/n9MDlbhB#33wlBLjLgh_tTo7NVkcxRQ) (ใน PC/Office/CU-Writer)
+ดาวน์โหลด CU Writer และรหัสต้นฉบับของ CU Writer 1.41 ได้[ที่นี่](https://archive.org/details/cu-writer)
+หรือ[ที่นี่](https://mega.nz/folder/n9MDlbhB#33wlBLjLgh_tTo7NVkcxRQ) (ใน PC/Office/CU-Writer)
 หรือที่ ftp://ftp.cs.washington.edu/pub/thaisys/software/dos/cu-writer/
 
 ## คู่มือ
-[รายการคู่มือ](./CU-Writer-Manual.md)
+[รายการคู่มือ](https://github.com/kytulendu/CW141/wiki/CU-Writer-Manual)
 
 ## อ้างอิง
 
@@ -122,6 +123,6 @@
 * ดุสิต เลาหสินณรงค์. *เทคนิคพิเศษในการใช้งาน CU - WRITER*. คอมพิวเตอร์ทูเดย์ 4, 40 (ต.ค.2537). หน้า 61-64.
 
 ### อื่นๆ
-* [เอกสาร และคู่มือที่มาพร้อมกับโปรแกรม CU-Writer](https://mega.nz/folder/n9MDlbhB#33wlBLjLgh_tTo7NVkcxRQ) (ใน PC/Office/CU-Writer)
+* [เอกสาร และคู่มือที่มาพร้อมกับโปรแกรม CU-Writer](https://archive.org/details/cu-writer) (ใน CWDOC)
 
 _เนื้อหาบางส่วนนำมาจาก [วิกิพีเดีย](https://th.wikipedia.org/wiki/%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%B9%E0%B9%84%E0%B8%A3%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)_
