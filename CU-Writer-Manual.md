@@ -8,7 +8,7 @@ List of printable manual that include with CU Writer distributions that I can fi
 * CU-Writer 1.52 manual
 * CU-Writer 1.6 manual
 
-Download all manual [Here](http://goo.gl/b0PCyM) (in PC/Office/CU-Writer/CWDOC.7z).
+Download all manual [Here](https://mega.nz/folder/n9MDlbhB#33wlBLjLgh_tTo7NVkcxRQ) (in PC/Office/CU-Writer/CWDOC.7z).
 
 # Books
 * เดือน สินธุพันธ์ประทุม, สำนวน หิรัญวงษ์. CU Writer : ศึกษาด้วยตนเอง เวอร์ชัน 1.52 และ 1.6. พิมพ์ครั้งที่ 2. กรุงเทพฯ : โรงพิมพ์จุฬาลงกรณ์มหาวิทยาลัย, 2536.
