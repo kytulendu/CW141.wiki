@@ -1,6 +1,6 @@
 # CU Writer
 
-![CU-WRITER 1.41, Jun 25 1990](http://i.imgur.com/LpwIBmv.png)
+![CU-WRITER 1.41, Jun 25 1990](./resources/CU-WRITER_1.6_1993-12-14.png)
 
 พื้นที่ทำงานเอกสารบนซียูไรเตอร์
 
@@ -44,6 +44,15 @@
 นอกจากนี้ยังมีรุ่นอื่นๆ อีก เช่น ซียูไรเตอร์ฉบับภาษาลาว, ซียูไรเตอร์ซึ่งดัดแปลงสำหรับใช้กับเครื่องคอมพิวเตอร์ NEC PC-9801 โดยนายวิวัฒน์  วงศ์วราวิภัทร์ และ CW สุขุม ที่ดัดแปลงจากรุ่น 1.52 เพื่อเพิ่มการทำงานสำหรับอักษรเบรลล์ เป็นต้น
 
 ## จุฬาจารึก
+
+![CU Writer for Windows 77](./resources/CWW77.png)
+
+พื้นที่ทำงานเอกสารบนซียูไรเตอร์สำหรับวินโดวส์
+
+![CU Writer for Windows icon](./resources/CWW_icon.png) ![CU Print for Windows icon](./resources/CWWPRINT_icon.png)
+
+ไอคอนของ CU Writer และ CU Print for Windows
+
 ในปี พ.ศ.2537 ได้ปรับปรุง CU Writer รุ่น 1.52 ให้สามารถทำงานบน Windows 3.1 ได้ (ทั้งรุ่นภาษาไทย และภาษาอังกฤษ) ภายใต้ชื่อโครงการ "จุฬาจารึก" หรือ CU Writer for Windows 77 (CWW77) ซึ่งได้รับการสนับสนุนจากมูลนิธิปูนซีเมนต์ไทย โดยมีคุณสมบัติเหมือนรุ่น 1.52 ทุกประการ และสามารถใส่รูปภาพไว้ในเอกสารได้ โปรแกรม "จุฬาจารึก" ได้รับรางวัลชมเชยประเภทสิ่งประดิษฐ์ซอฟต์แวร์ของมหาวิทยาลัยจุฬาลงกรณ์ ในปี พ.ศ.2538
 
 ในปี พ.ศ.2540 ได้พัฒนาส่วนเสริมของโปรแกรม Netscape Navigator และ Internet Explorer เพื่อให้สามารถแสดงเอกสารที่สร้างด้วย CU-Writer รุ่น 1.52 และ "จุฬาจารึก" บน World Wide Web ได้
@@ -78,20 +87,20 @@
 * สุวพจน์ จันทโรจนวงศ์
 
 ## รายการรุ่น
-[รายการรุ่น](https://github.com/kytulendu/CW141/wiki/CU-Writer-Version-Listing)
+[รายการรุ่น](./CU-Writer-Version-Listing.md)
 
 ## รูปแบบไฟล์
-[รูปแบบไฟล์](https://github.com/kytulendu/CW141/wiki/File-Format)
+[รูปแบบไฟล์](./File-Format.md)
 
 ## ภาพหน้าจอ
-[ภาพหน้าจอของ CU Writer รุ่นต่างๆ](https://github.com/kytulendu/CW141/wiki/Screenshot)
+[ภาพหน้าจอของ CU Writer รุ่นต่างๆ](./Screenshot.md)
 
 ## ลิงค์ดาวน์โหลด
-ดาวน์โหลด CU Writer และรหัสต้นฉบับของ CU Writer 1.41 ได้[ที่นี่](http://goo.gl/b0PCyM) (ใน PC/Office/CU-Writer)
+ดาวน์โหลด CU Writer และรหัสต้นฉบับของ CU Writer 1.41 ได้[ที่นี่](https://mega.nz/folder/n9MDlbhB#33wlBLjLgh_tTo7NVkcxRQ) (ใน PC/Office/CU-Writer)
 หรือที่ ftp://ftp.cs.washington.edu/pub/thaisys/software/dos/cu-writer/
 
 ## คู่มือ
-[รายการคู่มือ](https://github.com/kytulendu/CW141/wiki/CU-Writer-Manual)
+[รายการคู่มือ](./CU-Writer-Manual.md)
 
 ## อ้างอิง
 
@@ -113,6 +122,6 @@
 * ดุสิต เลาหสินณรงค์. *เทคนิคพิเศษในการใช้งาน CU - WRITER*. คอมพิวเตอร์ทูเดย์ 4, 40 (ต.ค.2537). หน้า 61-64.
 
 ### อื่นๆ
-* [เอกสาร และคู่มือที่มาพร้อมกับโปรแกรม CU-Writer](http://goo.gl/4wNwx9)
+* [เอกสาร และคู่มือที่มาพร้อมกับโปรแกรม CU-Writer](https://mega.nz/folder/n9MDlbhB#33wlBLjLgh_tTo7NVkcxRQ) (ใน PC/Office/CU-Writer)
 
 _เนื้อหาบางส่วนนำมาจาก [วิกิพีเดีย](https://th.wikipedia.org/wiki/%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%B9%E0%B9%84%E0%B8%A3%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)_
