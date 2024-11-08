@@ -28,7 +28,7 @@ The character in hex use to create table below.
     96    96    96
     9a 95 90 95 9b
 
-![Table](./resources/CW_table.png)
+![Table](https://raw.githubusercontent.com/wiki/kytulendu/CW141/resources/CW_table.png)
 
 ## Dot Command
 
