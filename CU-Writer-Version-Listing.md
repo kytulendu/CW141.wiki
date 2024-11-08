@@ -52,7 +52,7 @@ All version support following printer, except version 1.0 Feb 12 1990, can only 
 | Month | Date | Year |   Time   | Version | Available | CU Release | Included in | Comment |
 |:-----:|:----:|:----:|:--------:|:------- |:---------:|:----------:|:-----------:|:------- |
 | Nov   |  07  | 1989 | 01:23:58 |   1.4   |    Yes    |     No     | CU Writer 1.4 [PC-98] | รุ่นทดลอง ดัดแปลงให้ NEC-9801 โดย วิวัฒน์ วงศ์วราวิภัทร์ |
-| Feb   |  12  | 1990 | 23:52:57 |   1.0   |    Yes    |     Yes    | ไม่ได้รวมอยู่ใน CU Writer รุ่นใดๆ | 1.0 รุ่นทดลอง พัฒนามาจาก CU PRINT 1.41 ใช้กับเครื่องพิมพ์ HP LASER Compatible (LASERP.EXE) |
+| Feb   |  12  | 1990 | 23:52:57 |   1.0   |    Yes    |     Yes    | ไม่ได้รวมอยู่ใน CU Writer รุ่นใดๆ (LASERP.EXE) | 1.0 รุ่นทดลอง พัฒนามาจาก CU PRINT 1.41 ใช้กับเครื่องพิมพ์ HP LASER Compatible |
 | Jun   |  25  | 1990 | 21:39:18 |   1.41  |    Yes    |     Yes    | CU Writer 1.41 |  |
 | Dec   |  02  | 1990 | 01:42:40 |   1.5   |    Yes    |     Yes    | CU Writer 1.5 | รองรับเครื่องพิมพ์ OLYMPIA, OKI LASER PRINTER |
 | Mar   |  11  | 1991 | 11:00:12 |   1.43  |    No     |     Yes    |  | รองรับเครื่องพิมพ์ OKI LASER PRINTER |
