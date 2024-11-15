@@ -106,10 +106,10 @@ There are several formats as follows:
 
     3. .M<function>(<text1>,<text2>,...)
        The possible <function> are as follows
-           - [ ]          Put in big brackets
-           - int(a,b,c)   Integrate function a from b to c, example: int(TestFunc,From,To)
-           - cint(a,b,c)  Close Integral a from b to c, example: cint(TestFunc,From,To)
-           - lim(a,b)     Limit function a Condition b, example: lim("sin(x)",x->0)
+           - [ ]          big brackets
+           - int(a,b,c)   integrate function a from b to c, example: int(TestFunc,From,To)
+           - cint(a,b,c)  close integral a from b to c, example: cint(TestFunc,From,To)
+           - lim(a,b)     limit function a Condition b, example: lim("sin(x)",x->0)
            - root(x)      square root sign, example: root(4+5)
            - conj(x)      cross mark sign, example: conj(3+4i)
            - abs(x)       absolute value sign, example: abs(4/5)
