@@ -76,7 +76,7 @@ Note: Can use lower case.
 | .SK          | Mark end of mailmerge, at end of letter             |
 | .CW n        | Character per inch, default 10 : 5, 12, 15, 20, 10  |
 
-**Math equations support in CU-Writer 1.6**
+### Math equations support in CU-Writer 1.6
 
 From `CW16.DOC`
 
