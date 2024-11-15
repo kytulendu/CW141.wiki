@@ -36,7 +36,10 @@ Kaset-CW (Kaset CU-Writer) character encoding differs by adding Thai digit (90h-
 | 16  |   [SYN]    | `<Ctrl><P><V>` | Toggles subscript mode        |
 | 17  |   [ETB]    | `<Ctrl><P><W>` | Toggles italic mode           |
 | 1A  |   [SUB]    |                | End-of-file character         |
-| 1B  |            |                | Unknown, at begin of line, CU-Writer 1.6 |
+| 1B  |   [ESC]    | `<Ctrl><U><S>` | Toggles font 1, CU-Writer 1.6 |
+| 1C  |    [FS]    | `<Ctrl><U><S>` | Toggles font 2, computer font style, CU-Writer 1.6 |
+| 1D  |    [GS]    | `<Ctrl><U><S>` | Toggles font 3, CU-Writer 1.6 |
+| 1E  |    [RS]    | `<Ctrl><U><S>` | Toggles font 4, similar to font 1 but have characters for German and French, CU-Writer 1.6 |
 | 8D  |            |                | Soft Carriage Return (inserted, followed by newline CR+LF (0D 0A) to mark soft line break at word-wrap) |
 | A0  |            |                | zero-width space, inserted from Thai word separator software like Rama SpellCheck and iRC ZeWrite. Used by Desktop Publishing software to help separate Thai words. This character is not displaying a visible space in the rendered text. |
 
@@ -72,6 +75,55 @@ Note: Can use lower case.
 | .RV v1,v2,v3,... | Set variable for mailmerge, variable name is less than 20 character long, 15 variables maximum, Using &v1& &v2& ... on document. Data is less than 40 characters (count space). |
 | .SK          | Mark end of mailmerge, at end of letter             |
 | .CW n        | Character per inch, default 10 : 5, 12, 15, 20, 10  |
+
+**Math equations support in CU-Writer 1.6**
+
+From `CW16.DOC`
+
+Printing a mathematical equation is done by starting a line (at column 1) with dot Command ".M".
+The text following .M will be a mathematical equation.
+
+There are several formats as follows:
+
+    1. .M"Hello World"    will display Hello World
+       .MHello World      same with above
+       The text in quotation marks is to display that text
+       The quotation marks may not be necessary if the text does not match the special symbols.
+
+    2. .M<text1><connector><text2>
+       Possible <connector>
+           ^ Printing text in exponent form, <text2> in the top right corner of <text1>
+           / Printing in fractional form, <text1> is on top <text2> is below
+           ~ Connects <text1> and <text2>
+       Example:
+           - .M "x"^"y"
+           - .M "abc"/"x"
+           - .M "a "~"B"/"C"^"2"
+       The order of precedence is ^ / and ~ respectively.
+       However, we can control the order by using parentheses, for example:
+           - .M (B/C)^2~ ~B/C^2
+       If you want to type parentheses, put them in quotation marks.
+
+    3. .M<function>(<text1>,<text2>,...)
+       The possible <function> are as follows
+           - [ ]          Put in big brackets
+           - int(a,b,c)   Integrate function a from b to c, example: int(TestFunc,From,To)
+           - cint(a,b,c)  Close Integral a from b to c, example: cint(TestFunc,From,To)
+           - lim(a,b)     Limit function a Condition b, example: lim("sin(x)",x->0)
+           - root(x)      square root sign, example: root(4+5)
+           - conj(x)      cross mark sign, example: conj(3+4i)
+           - abs(x)       absolute value sign, example: abs(4/5)
+           - sum(x)       sum sign, example: sum(2i+1,i=1,10)
+           - pie(x)       product sign, example: pie(2x,x=1,k)
+       Example:
+           - .M[2/3]^6
+           - .Mint("sin(x)",0,)~" dx "
+           - .Mcint("sin(x)"/"cos(x)",0,2)~" "~[dx/3]
+           - .Mlim("sin(x)"/x,x->0)
+           - .Mroot("X"/"2+3")
+           - .Mconj(x+2i)
+           - .M ~sum(n(n+1),n=1,10)
+           - .M ~pie("(s + a i )",i=1,n)
 
 ## Options
 
