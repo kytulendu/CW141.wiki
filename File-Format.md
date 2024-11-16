@@ -55,6 +55,14 @@ The character in hex use to create table below.
 
 ![Table](https://raw.githubusercontent.com/wiki/kytulendu/CW141/resources/CW_table.png)
 
+### CU Writer for Windows 77
+
+CU Writer for Windows added support for BMP (Bitmap) and WMF (Windows Metafile) image in document by insert it from clipboard.
+
+```
+09 0d 0a     /* signature */
+```
+
 ## Dot Command
 
 These commands are intended to be on a line by themselves, and started with the dot (.).
