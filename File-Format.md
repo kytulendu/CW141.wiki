@@ -47,19 +47,21 @@ Kaset-CW (Kaset CU-Writer) character encoding differs by adding Thai digit (90h-
 
 These character was use as box-drawing characters for making table in CU-Writer.
 
-| Hex | Character |
-|:---:|:---------:|
-| 8F  | ┼ |
-| 90  | ┴ |
-| 91  | ┬ |
-| 92  | ┤ |
-| 93  | ├ |
-| 95  | ─ |
-| 96  | │ |
-| 98  | ┌ |
-| 99  | ┐ |
-| 9A  | └ |
-| 9B  | ┘ |
+Kaset-CW character encoding have different table code.
+
+| TIS-620 | Kaset | Character |
+|:-------:|:-----:|:---------:|
+| 8F | 8A | ┼ |
+| 90 | 88 | ┴ |
+| 91 | 89 | ┬ |
+| 92 | 87 | ┤ |
+| 93 | 86 | ├ |
+| 95 | 85 | ─ |
+| 96 | 84 | │ |
+| 98 | 80 | ┌ |
+| 99 | 81 | ┐ |
+| 9A | 82 | └ |
+| 9B | 83 | ┘ |
 
 ### CU Writer for Windows 77
 
