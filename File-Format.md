@@ -45,7 +45,7 @@ Kaset-CW (Kaset CU-Writer) character encoding differs by adding Thai digit (90h-
 
 **Note:** Soft Carriage Return on TIS-620 is `8D`, on Kaset-CW is `F3`.
 
-### Table code
+## Table code
 
 These character was use as box-drawing characters for making table in CU-Writer.
 
