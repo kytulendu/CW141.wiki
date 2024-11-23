@@ -7,7 +7,7 @@ Use both KU (Kaset or เกษตร) and TIS-620 for character encoding, simil
 This was early Thai character encoding from Department of Computer Engineering, Kasetsart University.
 It was used mainly in microcomputer hardware and software before TIS-620 standard.
 
-The character encoding did not have Thai digit, `kho khuat (ฃ)`, `kho khon (ฅ)`, `tua lue (ฦ)`, `lak khang yao (ๅ)`.
+The character encoding did not have Thai digit, `kho khuat (ฃ)`, `kho khon (ฅ)`, `tua lue (ฦ)`, `lak khang yao (ๅ)`, `Phinthu (อฺ) ` and `Yamakkan (อ๎)`.
 
 Kaset-CW (Kaset CU-Writer) character encoding differs by adding Thai digit (90h-99h) and `tua lue (ฦ)` (CDh).
 
@@ -24,24 +24,24 @@ Kaset-CW (Kaset CU-Writer) character encoding differs by adding Thai digit (90h-
 
 ## Control Code
 
-| Hex | ASCII Char |       Key      |            Meaning            |
-|:---:|:----------:|:--------------:|:----------------------------- |
-| 02  |   [STX]    | `<Ctrl><P><B>` | Toggles Bold mode             |
-| 05  |   [ENQ]    | `<Ctrl><P><E>` | Toggles Enlarge mode          |
-| 0A  |   [LF]     |                |                               |
-| 0D  |   [CR]     |                | Followed by 0A (line feed), indicate newline |
-| 12  |   [DC2]    | `<Ctrl><P><R>` | Toggles double-underline mode |
-| 13  |   [DC3]    | `<Ctrl><P><S>` | Toggles underline mode        |
-| 14  |   [DC4]    | `<Ctrl><P><T>` | Toggles superscript mode      |
-| 16  |   [SYN]    | `<Ctrl><P><V>` | Toggles subscript mode        |
-| 17  |   [ETB]    | `<Ctrl><P><W>` | Toggles italic mode           |
-| 1A  |   [SUB]    |                | End-of-file character         |
-| 1B  |   [ESC]    | `<Ctrl><U><S>` | Toggles font 1, CU-Writer 1.6 |
-| 1C  |    [FS]    | `<Ctrl><U><S>` | Toggles font 2, computer font style, CU-Writer 1.6 |
-| 1D  |    [GS]    | `<Ctrl><U><S>` | Toggles font 3, CU-Writer 1.6 |
-| 1E  |    [RS]    | `<Ctrl><U><S>` | Toggles font 4, similar to font 1 but have characters for German and French, CU-Writer 1.6 |
-| 8D  |            |                | Soft Carriage Return (inserted, followed by line feed (LF) `0A` to mark soft line break at word-wrap) |
-| A0  |            |                | zero-width space, inserted from Thai word separator software like Rama SpellCheck and iRC ZeWrite. Used by Desktop Publishing software to help separate Thai words. This character is not displaying a visible space in the rendered text. |
+| Hex | ASCII |       Key      |            Meaning            |
+|:---:|:-----:|:--------------:|:----------------------------- |
+| 02  | [STX] | `<Ctrl><P><B>` | Toggles Bold mode             |
+| 05  | [ENQ] | `<Ctrl><P><E>` | Toggles Enlarge mode          |
+| 0A  |  [LF] |                |                               |
+| 0D  |  [CR] |                | Followed by 0A (line feed), indicate newline |
+| 12  | [DC2] | `<Ctrl><P><R>` | Toggles double-underline mode |
+| 13  | [DC3] | `<Ctrl><P><S>` | Toggles underline mode        |
+| 14  | [DC4] | `<Ctrl><P><T>` | Toggles superscript mode      |
+| 16  | [SYN] | `<Ctrl><P><V>` | Toggles subscript mode        |
+| 17  | [ETB] | `<Ctrl><P><W>` | Toggles italic mode           |
+| 1A  | [SUB] |                | End-of-file character         |
+| 1B  | [ESC] | `<Ctrl><U><S>` | Toggles font 1, CU-Writer 1.6 |
+| 1C  |  [FS] | `<Ctrl><U><S>` | Toggles font 2, computer font style, CU-Writer 1.6 |
+| 1D  |  [GS] | `<Ctrl><U><S>` | Toggles font 3, CU-Writer 1.6 |
+| 1E  |  [RS] | `<Ctrl><U><S>` | Toggles font 4, similar to font 1 but have characters for German and French, CU-Writer 1.6 |
+| 8D  |       |                | Soft Carriage Return (inserted, followed by line feed (LF) `0A` to mark soft line break at word-wrap) |
+| A0  |       |                | zero-width space, inserted from Thai word separator software like Rama SpellCheck and iRC ZeWrite. Used by Desktop Publishing software to help separate Thai words. This character is not displaying a visible space in the rendered text. |
 
 **Note:** Soft Carriage Return on TIS-620 is `8D`, on Kaset-CW is `F3`.
 
@@ -86,12 +86,12 @@ Note: Can use lower case.
 | .PN n        | Set current page number                             |
 | .PO n        | Set left margin                                     |
 | .PR n        | Set right margin                                    |
-| .HE text     | Page heading                                        |
-| .FO text     | Page footing                                        |
-| .PT text     | Page title (at front of page number, like Page 23 ) |
+| .HE text     | Print page heading                                  |
+| .FO text     | Print page footing                                  |
+| .PT text     | Print page title (at front of page number, like Page 23 ) |
 | .DF filename | Open file contain name list in `filename` for mailmerge, CSV file format |
 | .RV v1,v2,v3,... | Set variable for mailmerge, variable name is less than 20 character long, 15 variables maximum, Using &v1& &v2& ... on document. Data is less than 40 characters. |
-| .SK          | Skip next record, normally used to mark end of mailmerge at end of letter. |
+| .SK          | Skip next record, normally used to mark end of mailmerge at end of letter. |
 | .CW n        | Character per inch, default 10 : 5, 12, 15, 20, 10  |
 
 ### Math equations support in CU-Writer 1.6
