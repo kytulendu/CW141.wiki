@@ -9,7 +9,11 @@ List of printable manual that include with CU Writer distributions that I can fi
 * CU-Writer 1.52 manual
 * CU-Writer 1.6 manual
 
-Download all manual [Here](https://archive.org/details/cu-writer) or [Here](https://mega.nz/folder/n9MDlbhB#33wlBLjLgh_tTo7NVkcxRQ) (in PC/Office/CU-Writer/CWDOC.7z).
+Download all manual at
+
+- [CU Writer : ศึกษาด้วยตนเอง เวอร์ชัน 1.52 และ 1.6](https://archive.org/details/cu-writer_20241116)
+- [https://archive.org/details/cu-writer](https://archive.org/details/cu-writer)
+- [Khralkatorrix's Thai Software Archive](https://mega.nz/folder/n9MDlbhB#33wlBLjLgh_tTo7NVkcxRQ) in PC/Office/CU-Writer/CWDOC.7z
 
 # Books
 
