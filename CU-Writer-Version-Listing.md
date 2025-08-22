@@ -79,6 +79,7 @@ There also FED.EXE included in CU Writer 1.5.
 ## Utilities
 
 ### CUWINDEX.EXE
+
 โปรแกรมสร้างสร้างดรรชนี ผลงานของ นายนพดล  ตังควรรณวานิช และนาย สัมพันธ์ ระรื่นรมย์ นิสิตวิศวกรรมคอมพิวเตอร์  คณะวิศวกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย
 อาจารย์ที่ปรึกษาคือ อาจารย์ วันชัย ริ้วไพบูลย์
 
@@ -89,14 +90,17 @@ There also FED.EXE included in CU Writer 1.5.
 | Dec   |  16  | 1988 |   1.0   |    Yes    |
 
 ### CW-WS.EXE
+
 CU Writer <-> Word Star converter, included in CU Writer 1.41.
 
 ## CU Writer for Windows (จุฬาจารึก)
+
 Windows port of CU Writer 1.52. Programmed by Pichaya Jongtrakul. Funded by Computer Center at Siam Cement.
 
 ### CWW77 Beta 1
 
 ### CWW77 Beta 2
+
 April 09 1995
 Available for download.
 
@@ -114,6 +118,7 @@ Available for download.
    same in the CWW editor).
 
 ### CWW77 Release
+
 Jun 22 1995
 Available for download.
 
@@ -126,13 +131,16 @@ Available for download.
 2. Print page number in Thai or Arabic
 
 ### CWW78 Beta 1
+
 1996?
 Can only read its own (CWW78 Beta 1) format.
 
 ## CU Writer for Windows with Electronic Mail Extension
+
 พัฒนามาจาก CU Writer for Windows (CWW77) โดย ทิฆัมพร อุ่นเธียรนันท์
 
 ### CWW77 E1.1
+
 Available for download.
 
 |  File name   |  Version |    Date    |
@@ -184,10 +192,12 @@ Available for download.
 10. สามารถพิมพ์จดหมายฉบับที่เปิดอ่านออกทางเครื่องพิมพ์ได้
 
 ### CWW77 E1.1b
+
 1. สามารถ save password ได้
 2. สามารถเลือกรูปแบบของจดหมายที่ต้องการส่งได้ ทั้งแบบที่เป็น plain text และรูปแบบของแฟ้มข้อมูลของ CWW
 
 ### CWW77 E1.2
+
 Available for download.
 
 |  File name   |  Version |    Date    |
