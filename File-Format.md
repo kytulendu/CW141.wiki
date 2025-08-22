@@ -4,7 +4,7 @@ Use both KU (Kaset or เกษตร) and TIS-620 for character encoding, file 
 
 ## Kaset Thai character encoding
 
-This was early Thai character encoding from Department of Computer Engineering, Kasetsart University.
+Kaset (เกษตร) or KU Thai character encoding is an early Thai character encoding from Department of Computer Engineering, Kasetsart University.
 It was used mainly in microcomputer hardware and software before TIS-620 standard.
 
 The character encoding did not have Thai digit, `kho khuat (ฃ)`, `kho khon (ฅ)`, `tua lue (ฦ)`, `lak khang yao (ๅ)`, `Phinthu (อฺ) ` and `Yamakkan (อ๎)`.
